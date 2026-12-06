@@ -1,0 +1,69 @@
+[
+  {
+    "packageName": "com.wian.kidorb",
+    "version": "v509 \u00b7 2026-10-03",
+    "versionCode": 509,
+    "apk": "com.wian.kidorb_509.apk",
+    "sha256": "42d7adf9ea2bebd8f2f1505dd9b451e239c8fcf5af7c7e9b93fea5f02c77488d",
+    "signer": "663030de89812c6a9cf143122c55020749ed26cdb3a3390ae2eb6d164e3e7c95",
+    "abis": [],
+    "license": "GPL-3.0-or-later",
+    "source": "https://github.com/WianBroes/kidorb-inkorb",
+    "sourceArchive": "com.wian.kidorb_509_src.tar.gz",
+    "url": "https://f-droid.org/repo/com.wian.kidorb_509.apk",
+    "sourceUrl": "https://f-droid.org/repo/com.wian.kidorb_509_src.tar.gz",
+    "label": "KidOrb",
+    "category": "Create",
+    "description": "Paint a world of colour.",
+    "default": true,
+    "asset": "included-apps/com.wian.kidorb_509.apk",
+    "sourceSha256": "f3a887dc8dbf6e0c9fda5d3eb4c7c8fd90301512e5387f3a7a4b26d417864870"
+  },
+  {
+    "packageName": "net.gcompris.full",
+    "version": "26.2",
+    "versionCode": 260201,
+    "apk": "net.gcompris.full_260201.apk",
+    "sha256": "4524fd1e400d680836bb9096be33b4cd61ebd345c17b8c45f4d1982cb3121bec",
+    "signer": "95f3d424a1d80a260a8e6832f1b98abff4a72a86012acf85c8f524cfcb2dc7ee",
+    "abis": [
+      "arm64-v8a"
+    ],
+    "license": "AGPL-3.0-only",
+    "source": "https://invent.kde.org/education/gcompris",
+    "sourceArchive": "net.gcompris.full_260201_src.tar.gz",
+    "url": "https://f-droid.org/repo/net.gcompris.full_260201.apk",
+    "sourceUrl": "https://f-droid.org/repo/net.gcompris.full_260201_src.tar.gz",
+    "label": "GCompris",
+    "category": "Learn",
+    "description": "Little discoveries, every day.",
+    "default": true,
+    "asset": "included-apps/net.gcompris.full_260201.apk",
+    "sourceSha256": "952c80c87129db0e9e4335e7afff405321f962ad34873ce24b66dd03b98b4527"
+  },
+  {
+    "packageName": "org.jellyfin.mobile",
+    "version": "2.7.3",
+    "versionCode": 2070399,
+    "apk": "org.jellyfin.mobile_2070399.apk",
+    "sha256": "f9f4b3ab46cc9434df811194c2d4351417f4db83a4c1a0facd0a662d69533f7f",
+    "signer": "d881796ed2a67ff6ef9f676828723c6b1fa18e09388962cba4abc4a594a69131",
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "license": "GPL-2.0-or-later",
+    "source": "https://github.com/jellyfin/jellyfin-android",
+    "sourceArchive": "org.jellyfin.mobile_2070399_src.tar.gz",
+    "url": "https://f-droid.org/repo/org.jellyfin.mobile_2070399.apk",
+    "sourceUrl": "https://f-droid.org/repo/org.jellyfin.mobile_2070399_src.tar.gz",
+    "label": "Jellyfin",
+    "category": "Watch",
+    "description": "Your family films and favourites.",
+    "default": false,
+    "asset": "included-apps/org.jellyfin.mobile_2070399.apk",
+    "sourceSha256": "8d3db437589373b8ffe0b88408aaa9d9fbc6809cfb1eee0adfc05fbbfebd1e34"
+  }
+]

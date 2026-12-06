@@ -1,0 +1,14 @@
+.tools/
+.gradle/
+**/build/
+local.properties
+*.jks
+*.keystore
+.idea/
+captures/
+dist/
+.kotlin/
+__pycache__/
+*.pyc
+app/src/main/assets/included-apps/*.apk
+third_party/sources/

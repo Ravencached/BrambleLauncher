@@ -61,4 +61,4 @@ The project has been exercised on AOSP Android 11/15 emulators, a community Line
 
 ## License
 
-Bramble source and its original starter story are MIT licensed; see [LICENSE](LICENSE). The painted background was generated for this project. Android and companion-app names/icons belong to their respective owners. Optional companion binaries retain their upstream licenses and signatures; [notices](third_party/NOTICE.md).
+Bramble source and its original starter story are MIT licensed; see [LICENSE](LICENSE). Android and companion-app names/icons belong to their respective owners. Optional companion binaries retain their upstream licenses and signatures; [notices](third_party/NOTICE.md).

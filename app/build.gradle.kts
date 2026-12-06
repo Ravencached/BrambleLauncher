@@ -35,8 +35,9 @@ android {
     sourceSets.getByName("main").assets.setSrcDirs(emptyList<String>())
     listOf("debug", "release", "alpha").forEach { sourceSets.getByName(it).assets.srcDir("src/main/assets") }
     sourceSets.getByName("base").assets.srcDir(layout.buildDirectory.dir("generated/baseAssets"))
-    // Keep development updates signed consistently even when AVD scripts override ANDROID_USER_HOME.
-    signingConfigs.getByName("debug").storeFile = file("${System.getProperty("user.home")}/.android/debug.keystore")
+    // Preserve an established local signing identity; fresh machines use AGP's generated debug key.
+    val establishedDevelopmentKey = file("${System.getProperty("user.home")}/.android/debug.keystore")
+    if (establishedDevelopmentKey.isFile) signingConfigs.getByName("debug").storeFile = establishedDevelopmentKey
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     kotlinOptions { jvmTarget = "17" }
     lint { abortOnError = true }
